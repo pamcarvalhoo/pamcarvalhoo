@@ -27,23 +27,25 @@
 ## `01` // SOBRE MIM
 
 
+
 <div align="center">
+<pre>
 ┌──────────────────────────────────────────────┐
-│           INITIALIZING USER PROFILE          │
+│              INITIALIZING USER PROFILE       │
 ├──────────────────────────────────────────────┤
-│                                              │
-│  NAME       : Pamela Carvalho                │
-│  ROLE       : Student Developer              │
-│  EDUCATION  : Desenvolvimento de Sistemas    │
-│  INSTITUTION: SENAI                          │
-│  FOCUS      : Full Stack Development         │
-│  STATUS     : Constant Evolution             │
-│                                              │
+│ NAME       : Pamela Carvalho                 │
+│ ROLE       : Student Developer               │
+│ EDUCATION  : Desenvolvimento de Sistemas     │
+│ INSTITUTION: SENAI                            │
+│ FOCUS      : Full Stack Development          │
+│ STATUS     : Constant Evolution              │
 └──────────────────────────────────────────────┘
-</div
+</pre>
+</div>
 
 
-Olá! Sou estudante de **Desenvolvimento de Sistemas**, apaixonada por tecnologia, programação e criação de soluções digitais.
+
+Oii! Sou estudante de **Desenvolvimento de Sistemas no SENAI de Valinhos**, apaixonada por tecnologia, programação e criação de soluções digitais.
 
 Atualmente, estou desenvolvendo minhas habilidades em Front-End e Back-End, explorando novas ferramentas e aprimorando minha lógica de programação.
 
