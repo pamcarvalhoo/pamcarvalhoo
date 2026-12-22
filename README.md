@@ -31,7 +31,7 @@
 <div align="center">
 <pre>
 ┌──────────────────────────────────────────────┐
-│         INITIALIZING USER PROFILE            │
+│          INITIALIZING USER PROFILE           │
 ├──────────────────────────────────────────────┤
 │ NAME       : Pamela Carvalho                 │
 │ ROLE       : Student Developer               │
@@ -95,7 +95,7 @@ Version Control · Development Environment
 <div align="center">
 <pre>
 ┌──────────────────────────────────────────────┐
-│ AREA          | TECHNOLOGIES                 │
+│ AREA       | TECHNOLOGIES                    │
 ├──────────────────────────────────────────────┤
 │ Front-End  | JavaScript · HTML · CSS         │
 | Back-End   | JavaScript · Node.js            |
@@ -129,32 +129,11 @@ Version Control · Development Environment
 
 ---
 
-## `04` // CURRENT OBJECTIVES
-
-```console
-pamela@developer:~$ ./current_missions.sh
-
-[ACTIVE] Mastering JavaScript
-[ACTIVE] Improving programming logic
-[ACTIVE] Developing Front-End skills
-[ACTIVE] Exploring Node.js
-[ACTIVE] Studying PostgreSQL
-[ACTIVE] Practicing Git and GitHub
-
-[UPCOMING] Building complete applications
-[UPCOMING] Developing Full Stack projects
-[UPCOMING] Expanding technical knowledge
-
------------------------------------------------
-SYSTEM STATUS: EVOLVING...
-MISSION: BECOME A FULL STACK DEVELOPER
------------------------------------------------
-```
-
----
 
 
-## `05` // GITHUB ANALYTICS
+
+
+## `04` // GITHUB ANALYTICS
 
 <div align="center">
 
@@ -170,7 +149,7 @@ MISSION: BECOME A FULL STACK DEVELOPER
 
 ---
 
-## `06` // ACTIVITY MONITOR
+## `05` // ACTIVITY MONITOR
 
 <div align="center">
 
@@ -180,7 +159,7 @@ MISSION: BECOME A FULL STACK DEVELOPER
 
 ---
 
-## `07` // GITHUB TROPHIES
+## `06` // GITHUB TROPHIES
 
 <div align="center">
 
@@ -189,7 +168,7 @@ MISSION: BECOME A FULL STACK DEVELOPER
 </div>
 
 
-## `08` // CONTRIBUTION SNAKE
+## `07` // CONTRIBUTION SNAKE
 
 <div align="center">
 
@@ -198,7 +177,7 @@ MISSION: BECOME A FULL STACK DEVELOPER
 </div>
 
 
-## `09` // CONNECT WITH ME
+## `08` // CONNECT WITH ME
 
 <div align="center">
 
