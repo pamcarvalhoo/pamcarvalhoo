@@ -190,9 +190,11 @@ Version Control · Development Environment
 </a>
 
 
+
 <a href="https://www.linkedin.com/in/pamela-carvalho-tavares-2283233b0/">
-<img src="https://img.shields.io/badge/LINKEDIN-080808?style=for-the-badge&logo=linkedin&logoColor=FF1744"/>
+<img src="https://img.shields.io/badge/LINKEDIN-080808?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iNDgwIiB2aWV3Qm94PSIwIDAgNDggNDgiPjxwYXRoIGZpbGw9IiNGRjE3NDQiIGQ9Ik00MiA0SDZjLTEuMSAwLTIgLjktMiAydjM2YzAgMS4xLjkgMiAyIDJoMzZjMS4xIDAgMi0uOSAyLTJWNkM0NCA0LjkgNDMuMSA0IDQyIDR6TTIwIDE4aDZ2M2MuOS0xLjggMy0zIDYuMS0zIDUuMSAwIDYuOSA0IDYuOSA5LjZWMzRoLTZ2LTkuMmMwLTIuMi0uOC0zLjctMi43LTMuN2MtMiAwLTIuOSAxLjUtMi45IDMuN1YzNGgtNnYtMTZ6TTExIDE4aDZ2MTZoLTZ6bTMtMi4yYTIuOCAyLjggMCAxIDEgMC01LjYgMi44IDIuOCAwIDAgMSAwIDUuNnoiLz48L3N2Zz4%3D&logoColor=FF1744"/>
 </a>
+
 
 
 <a href="https://www.instagram.com/_pamcarvalhoo/">
