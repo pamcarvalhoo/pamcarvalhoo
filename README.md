@@ -22,26 +22,26 @@
 
 ✦ EST. 2026 — THE DEVELOPER JOURNAL ✦
 
-A space where technology meets creativity.
-
 </div>
 
 ## `01` // SOBRE MIM
 
-```bash
+
+<div align="center">
 ┌──────────────────────────────────────────────┐
 │           INITIALIZING USER PROFILE          │
 ├──────────────────────────────────────────────┤
 │                                              │
 │  NAME       : Pamela Carvalho                │
 │  ROLE       : Student Developer              │
-│  EDUCATION  : Desenvolvimento de Sistemas   │
+│  EDUCATION  : Desenvolvimento de Sistemas    │
 │  INSTITUTION: SENAI                          │
 │  FOCUS      : Full Stack Development         │
 │  STATUS     : Constant Evolution             │
 │                                              │
 └──────────────────────────────────────────────┘
-```
+</div
+
 
 Olá! Sou estudante de **Desenvolvimento de Sistemas**, apaixonada por tecnologia, programação e criação de soluções digitais.
 
