@@ -2,19 +2,19 @@
 
 <div align="center">
 
-<img width="100%" src="(https://capsule-render.vercel.app/api?type=waving\&color=0:050505,35:240609,70:680D19,100\:C11235\&height=200\&section=header\&text=PAMELA%20CARVALHO\&fontSize=43\&fontColor=FFFFFF\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER%20IN%20PROGRESS\&descAlignY=60\&descSize=14\&animation=fadeIn)"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving\&color=0:050505,35:240609,70:680D19,100\:C11235\&height=200\&section=header\&text=PAMELA%20CARVALHO\&fontSize=43\&fontColor=FFFFFF\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER%20IN%20PROGRESS\&descAlignY=60\&descSize=14\&animation=fadeIn"/>
 
-<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=FF1744&center=true&vCenter=true&width=650&lines=%3E+INITIALIZING+DEVELOPER+SYSTEM...;%3E+WELCOME+TO+MY+DIGITAL+UNIVERSE.;%3E+BUILDING+THE+FUTURE+WITH+CODE.;%3E+THINK.+CREATE.+INNOVATE](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=16\&duration=3000\&pause=1000\&color=FF1744\&center=true\&vCenter=true\&width=650\&lines=%3E+INITIALIZING+DEVELOPER+SYSTEM...;%3E+WELCOME+TO+MY+DIGITAL+UNIVERSE.;%3E+BUILDING+THE+FUTURE+WITH+CODE.;%3E+THINK.+CREATE.+INNOVATE)." alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=16\&duration=3000\&pause=1000\&color=FF1744\&center=true\&vCenter=true\&width=650\&lines=%3E+INITIALIZING+DEVELOPER+SYSTEM...;%3E+WELCOME+TO+MY+DIGITAL+UNIVERSE.;%3E+BUILDING+THE+FUTURE+WITH+CODE.;%3E+THINK.+CREATE.+INNOVATE." alt="Typing Animation"/>
 
 <br/>
 
-<img src="(https://img.shields.io/badge/SYSTEM-ONLINE-FF1744?style=for-the-badge\&logo=probot\&logoColor=white)"/>
-<img src="(https://img.shields.io/badge/FOCUS-FULL%20STACK-240609?style=for-the-badge\&logo=codefactor\&logoColor=FF1744)"/>
-<img src="(https://img.shields.io/badge/STATUS-LEARNING-240609?style=for-the-badge\&logo=github\&logoColor=FF1744)"/>
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-FF1744?style=for-the-badge\&logo=probot\&logoColor=white"/>
+<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK-240609?style=for-the-badge\&logo=codefactor\&logoColor=FF1744"/>
+<img src="https://img.shields.io/badge/STATUS-LEARNING-240609?style=for-the-badge\&logo=github\&logoColor=FF1744"/>
 
 <br/>\<br/>
 
-<img src="(https://komarev.com/ghpvc/?username=pamcarvalhoo\&label=PROFILE%20VIEWS\&color=C11235\&style=flat-square)"/>
+<img src="https://komarev.com/ghpvc/?username=pamcarvalhoo\&label=PROFILE%20VIEWS\&color=C11235\&style=flat-square"/>
 
 </div>
 
@@ -58,7 +58,7 @@ Gosto de aprender, experimentar novas possibilidades e transformar ideias em pro
 
 ### ◈ FRONT-END
 
-<img src="(https://skillicons.dev/icons?i=html,css,js\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=html,css,js\&theme=dark" />
 
 <sub>Structure · Styling · Interactivity\</sub>
 
@@ -185,7 +185,7 @@ MISSION: BECOME A FULL STACK DEVELOPER
 
 <div align="center">
 
-<img width="100%" src="(https://raw.githubusercontent.com/pamcarvalhoo/pamcarvalhoo/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/>
+<img width="100%" src="https://raw.githubusercontent.com/pamcarvalhoo/pamcarvalhoo/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
 
 </div>
 
