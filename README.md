@@ -2,7 +2,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,40:240609,75:680D19,100:C11235&height=180&section=header&text=PAMELA%20CARVALHO&fontSize=36&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20IN%20PROGRESS&descAlignY=60&descSize=13&animation=fadeIn"/>
+<p align="center">
+  <img src="./pamela-vintage-jazz-banner.gif" width="100%" alt="Pamela Carvalho - Vintage Jazz"/>
+</p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=400&size=16&duration=3500&pause=1200&color=D0B58A&center=true&vCenter=true&width=550&lines=Welcome+to+my+little+corner.;A+little+jazz%2C+a+little+code.;Creating+something+beautiful.;Developer+in+progress." />
 
