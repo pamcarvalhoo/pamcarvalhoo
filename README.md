@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving\&color=0:050505,35:240609,70:680D19,100\:C11235\&height=200\&section=header\&text=PAMELA%20CARVALHO\&fontSize=43\&fontColor=FFFFFF\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER%20IN%20PROGRESS\&descAlignY=60\&descSize=14\&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,40:240609,75:680D19,100:C11235&height=180&section=header&text=PAMELA%20CARVALHO&fontSize=36&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20IN%20PROGRESS&descAlignY=60&descSize=13&animation=fadeIn"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=16\&duration=3000\&pause=1000\&color=FF1744\&center=true\&vCenter=true\&width=650\&lines=%3E+INITIALIZING+DEVELOPER+SYSTEM...;%3E+WELCOME+TO+MY+DIGITAL+UNIVERSE.;%3E+BUILDING+THE+FUTURE+WITH+CODE.;%3E+THINK.+CREATE.+INNOVATE." alt="Typing Animation"/>
 
@@ -14,7 +14,7 @@
 
 <br/>\<br/>
 
-<img src="https://komarev.com/ghpvc/?username=pamcarvalhoo\&label=PROFILE%20VIEWS\&color=C11235\&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=pamcarvalhoo&label=PROFILE%20VIEWS&color=C11235&style=flat-square"/>
 
 </div>
 
