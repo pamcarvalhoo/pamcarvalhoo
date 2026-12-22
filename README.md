@@ -189,9 +189,11 @@ Version Control · Development Environment
 <img src="https://img.shields.io/badge/GITHUB-080808?style=for-the-badge&logo=github&logoColor=FF1744"/>
 </a>
 
+
 <a href="https://www.linkedin.com/in/pamela-carvalho-tavares-2283233b0/">
 <img src="https://img.shields.io/badge/LINKEDIN-080808?style=for-the-badge&logo=linkedin&logoColor=FF1744"/>
 </a>
+
 
 <a href="https://www.instagram.com/_pamcarvalhoo/">
 <img src="https://img.shields.io/badge/INSTAGRAM-080808?style=for-the-badge&logo=instagram&logoColor=FF1744"/>
@@ -206,8 +208,6 @@ Version Control · Development Environment
 <br/>
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C11235,50:680D19,100:050505&height=120&section=footer"/>
 
 ### ◈ SYSTEM SHUTDOWN: DISABLED
 
