@@ -8,8 +8,9 @@
 
 <br/>
 
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Pamcarvalho0&label=PROFILE%20VIEWS&color=963F46&label_color=49352D&style=flat-square" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=Pamcarvalho0&label=PROFILE+VIEWS&color=963F46&style=flat-square" alt="Profile Views"/>
 </p>
 
 
