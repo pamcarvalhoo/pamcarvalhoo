@@ -150,13 +150,15 @@ Version Control · Development Environment
 ---
 
 
+
 ## `05` // ACTIVITY MONITOR
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pamcarvalhoo&bg_color=000000&color=FFFFFF&line=FF1744&point=C11235&area=true&area_color=680D19&hide_border=true&custom_title=DEVELOPER%20ACTIVITY%20MONITOR"/>
+<img width="100%" src="https://gitshine.com/graph?username=pamcarvalhoo&bg_color=000000&color=FFFFFF&line=FF1744&point=C11235&area=true&area_color=680D19&hide_border=true&custom_title=DEVELOPER%20ACTIVITY%20MONITOR"/>
 
 </div>
+
 
 
 ---
@@ -165,7 +167,7 @@ Version Control · Development Environment
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=pamcarvalhoo&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=4"/>
+<img width="100%" src="https://gitshine.com/trophy?username=pamcarvalhoo&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=4"/>
 
 </div>
 
