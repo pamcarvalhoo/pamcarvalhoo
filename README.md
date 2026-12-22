@@ -36,7 +36,7 @@
 │ NAME       : Pamela Carvalho                 │
 │ ROLE       : Student Developer               │
 │ EDUCATION  : Desenvolvimento de Sistemas     │
-│ INSTITUTION: SENAI                            │
+│ INSTITUTION: SENAI                           │
 │ FOCUS      : Full Stack Development          │
 │ STATUS     : Constant Evolution              │
 └──────────────────────────────────────────────┘
@@ -54,9 +54,9 @@ Meu objetivo é me tornar uma desenvolvedora Full Stack, criando aplicações fu
 Gosto de aprender, experimentar novas possibilidades e transformar ideias em projetos.
 
 ### Code & Rhythm
-> **The Police** — *Every Breath You Take (1983)*  
-> `01:45 ━━●━━━━━━━ 04:13` ⇆ ◁ ❚❚ ▷ ↻  
-> *"Every breath you take, every commit you make... I'll be reviewing you."*
+> **Inspirated by Sade** — *Smooth Operator*  
+> `01:25 ━━●━━━━━━━ 04:18` ⇆ ◁ ❚❚ ▷ ↻  
+> *"Smooth code, quiet mind, endless possibilities."*
 
 
 ---
