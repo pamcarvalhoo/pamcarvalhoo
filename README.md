@@ -219,9 +219,8 @@ Version Control · Development Environment
 
 </div>
 
-<img src="https://img.shields.io/badge/POWERED%20BY-CURIOSITY-080808?style=flat-square&labelColor=080808&color=FF1744"/>
 
-<br/><br/>
+<img src="https://img.shields.io/badge/POWERED%20BY-JAZZ%20%26%20CODE-080808?style=flat-square&labelColor=080808&color=FF1744"/>
 
 
 <sub>© 2026 Pamela Carvalho · All systems operational.</sub>
