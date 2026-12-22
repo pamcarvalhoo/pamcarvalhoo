@@ -31,7 +31,7 @@
 <div align="center">
 <pre>
 ┌──────────────────────────────────────────────┐
-│              INITIALIZING USER PROFILE       │
+│         INITIALIZING USER PROFILE            │
 ├──────────────────────────────────────────────┤
 │ NAME       : Pamela Carvalho                 │
 │ ROLE       : Student Developer               │
@@ -53,6 +53,8 @@ Meu objetivo é me tornar uma desenvolvedora Full Stack, criando aplicações fu
 
 Gosto de aprender, experimentar novas possibilidades e transformar ideias em projetos.
 
+Meu interesse pessoal é o aprofundamento em Front-end, com foco na construção de interfaces, experiência do usuário e desenvolvimento web.
+
 ### Code & Rhythm
 > **Inspirated by Sade** — *Smooth Operator*  
 > `01:25 ━━●━━━━━━━ 04:18` ⇆ ◁ ❚❚ ▷ ↻  
@@ -61,51 +63,47 @@ Gosto de aprender, experimentar novas possibilidades e transformar ideias em pro
 
 ---
 
-## `02` // MINHA CAIXA DE FERRAMENTAS
+## `♬ 02` // MINHA CAIXA DE FERRAMENTAS
 
 <div align="center">
 
-### ◈ FRONT-END
+FRONT-END
 
-<img src="https://skillicons.dev/icons?i=html,css,js\&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
 
-<sub>Structure · Styling · Interactivity\</sub>
+Structure · Style · Interaction
 
-<br/>\<br/>
+BACK-END
 
-### ◈ BACK-END
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark"/>
 
-<img src="(https://skillicons.dev/icons?i=js,nodejs\&theme=dark)" />
+Logic · Server-side Development
 
-<sub>Logic · Server-side Development\</sub>
+DATABASE
 
-<br/>\<br/>
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark"/>
 
-### ◈ DATABASE
+Data · SQL · Organization
 
-<img src="(https://skillicons.dev/icons?i=postgres\&theme=dark)" />
+TOOLS
 
-<sub>Database Management · SQL\</sub>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 
-<br/>\<br/>
-
-### ◈ DEVELOPMENT TOOLS
-
-<img src="(https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" />
-
-<sub>Version Control · Repository Management · Code Editor\</sub>
-
-</div>
+Version Control · Development Environment
 
 ### TECHNOLOGY OVERVIEW
-
-| AREA         | TECHNOLOGIES            |
-| :----------- | :---------------------- |
-| 🎨 Front-End | JavaScript · HTML · CSS |
-| ⚙️ Back-End  | JavaScript · Node.js    |
-| 🗄️ Database | PostgreSQL              |
-| 🛠️ Tools    | Git · GitHub · VS Code  |
-
+<div align="center">
+<pre>
+┌──────────────────────────────────────────────┐
+│ AREA          | TECHNOLOGIES                 │
+├──────────────────────────────────────────────┤
+│ Front-End  | JavaScript · HTML · CSS         │
+| Back-End   | JavaScript · Node.js            |
+| Database   | PostgreSQL                      │
+| Tools      | Git · GitHub · VS Code          │
+└──────────────────────────────────────────────┘
+</pre>
+</div>
 ---
 
 ## `03` // FEATURED PROJECTS
@@ -159,13 +157,13 @@ MISSION: BECOME A FULL STACK DEVELOPER
 
 <div align="center">
 
-<img width="49%" src="(https://github-readme-stats.vercel.app/api?username=pamcarvalhoo\&show_icons=true\&hide_border=true\&include_all_commits=true\&count_private=true\&bg_color=080808\&title_color=FF1744\&icon_color=C11235\&text_color=FFFFFF)"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pamcarvalhoo\&show_icons=true\&hide_border=true\&include_all_commits=true\&count_private=true\&bg_color=080808\&title_color=FF1744\&icon_color=C11235\&text_color=FFFFFF"/>
 
-<img width="49%" src="(https://github-readme-stats.vercel.app/api/top-langs/?username=pamcarvalhoo\&layout=compact\&hide_border=true\&langs_count=8\&bg_color=080808\&title_color=FF1744\&text_color=FFFFFF)"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pamcarvalhoo\&layout=compact\&hide_border=true\&langs_count=8\&bg_color=080808\&title_color=FF1744\&text_color=FFFFFF"/>
 
 <br/>\<br/>
 
-<img width="75%" src="(https://streak-stats.demolab.com?user=pamcarvalhoo\&theme=dark\&hide_border=true\&background=080808\&ring=FF1744\&fire=C11235\&currStreakLabel=FF1744\&sideLabels=FFFFFF\&dates=999999)"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=pamcarvalhoo\&theme=dark\&hide_border=true\&background=080808\&ring=FF1744\&fire=C11235\&currStreakLabel=FF1744\&sideLabels=FFFFFF\&dates=999999"/>
 
 </div>
 
@@ -175,7 +173,7 @@ MISSION: BECOME A FULL STACK DEVELOPER
 
 <div align="center">
 
-<img width="100%" src="(https://github-readme-activity-graph.vercel.app/graph?username=pamcarvalhoo\&bg_color=080808\&color=FFFFFF\&line=FF1744\&point=C11235\&area=true\&area_color=680D19\&hide_border=true\&custom_title=DEVELOPER%20ACTIVITY%20MONITOR)"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pamcarvalhoo\&bg_color=080808\&color=FFFFFF\&line=FF1744\&point=C11235\&area=true\&area_color=680D19\&hide_border=true\&custom_title=DEVELOPER%20ACTIVITY%20MONITOR"/>
 
 </div>
 
@@ -185,7 +183,7 @@ MISSION: BECOME A FULL STACK DEVELOPER
 
 <div align="center">
 
-<img width="100%" src="[https://github-profile-trophy.vercel.app/?username=pamcarvalhoo&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=4](https://github-profile-trophy.vercel.app/?username=pamcarvalhoo\&theme=darkhub\&no-frame=true\&no-bg=true\&margin-w=8\&column=4)"/>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=pamcarvalhoo\&theme=darkhub\&no-frame=true\&no-bg=true\&margin-w=8\&column=4"/>
 
 </div>
 
@@ -226,13 +224,13 @@ MISSION: BECOME A FULL STACK DEVELOPER
 
 <div align="center">
 
-<img width="100%" src="(https://capsule-render.vercel.app/api?type=waving\&color=0): C11235,50:680D19,100:050505&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving\&color=0: C11235,50:680D19,100:050505&height=120&section=footer"/>
 
 ### ◈ SYSTEM SHUTDOWN: DISABLED
 
 `DREAM. DEVELOP. DEPLOY. REPEAT.`
 
-<img src="(https://img.shields.io/badge/POWERED%20BY-CURIOSITY-080808?style=flat-square\&labelColor=080808\&color=FF1744)"/>
+<img src="https://img.shields.io/badge/POWERED%20BY-CURIOSITY-080808?style=flat-square\&labelColor=080808\&color=FF1744"/>
 
 <br/>
 
