@@ -22,8 +22,8 @@ jobs:
         with:
           github_user_name: pamcarvalhoo
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=FF1744&color_dots=080808,2B080D,680D19,C11235,FF1744
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=FF1744&color_dots=080808,2B080D,680D19,C11235,FF1744
+            dist/github-contribution-grid-snake.svg?color_snake=FF1744&color_dots=FCE4EC,FFB3C1,FF6685,C11235,FF1744
+            dist/github-contribution-grid-snake-dark.svg?color_snake=FF1744&color_dots=FCE4EC,FFB3C1,FF6685,C11235,FF1744
 
       - name: Publish Snake Animation
         uses: crazy-max/ghaction-github-pages@v4
