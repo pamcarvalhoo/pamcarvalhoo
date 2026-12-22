@@ -213,10 +213,19 @@ Version Control · Development Environment
 
 `DREAM. DEVELOP. DEPLOY. REPEAT.`
 
+<div align="center">
+
+<img width="100%" src="./footer-vintage-red.gif"/>
+
+</div>
+
 <img src="https://img.shields.io/badge/POWERED%20BY-CURIOSITY-080808?style=flat-square&labelColor=080808&color=FF1744"/>
 
 <br/><br/>
 
+
 <sub>© 2026 Pamela Carvalho · All systems operational.</sub>
 
 </div>
+
+
