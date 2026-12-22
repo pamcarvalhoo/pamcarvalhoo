@@ -153,17 +153,18 @@ MISSION: BECOME A FULL STACK DEVELOPER
 
 ---
 
+
 ## `05` // GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pamcarvalhoo\&show_icons=true\&hide_border=true\&include_all_commits=true\&count_private=true\&bg_color=080808\&title_color=FF1744\&icon_color=C11235\&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=pamcarvalhoo&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=000000&title_color=FF1744&icon_color=C11235&text_color=FFFFFF"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pamcarvalhoo\&layout=compact\&hide_border=true\&langs_count=8\&bg_color=080808\&title_color=FF1744\&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pamcarvalhoo&layout=compact&hide_border=true&langs_count=8&bg_color=000000&title_color=FF1744&text_color=FFFFFF"/>
 
-<br/>\<br/>
+<br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=pamcarvalhoo\&theme=dark\&hide_border=true\&background=080808\&ring=FF1744\&fire=C11235\&currStreakLabel=FF1744\&sideLabels=FFFFFF\&dates=999999"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=pamcarvalhoo&theme=dark&hide_border=true&background=000000&ring=FF1744&fire=C11235&currStreakLabel=FF1744&sideLabels=FFFFFF&dates=999999"/>
 
 </div>
 
