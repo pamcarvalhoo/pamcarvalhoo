@@ -180,6 +180,7 @@ Version Control · Development Environment
 </div>
 
 
+
 ## `08` // CONNECT WITH ME
 
 <div align="center">
@@ -202,20 +203,19 @@ Version Control · Development Environment
 
 </div>
 
-
-
+<br/>
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving\&color=0: C11235,50:680D19,100:050505&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C11235,50:680D19,100:050505&height=120&section=footer"/>
 
 ### ◈ SYSTEM SHUTDOWN: DISABLED
 
 `DREAM. DEVELOP. DEPLOY. REPEAT.`
 
-<img src="https://img.shields.io/badge/POWERED%20BY-CURIOSITY-080808?style=flat-square\&labelColor=080808\&color=FF1744"/>
+<img src="https://img.shields.io/badge/POWERED%20BY-CURIOSITY-080808?style=flat-square&labelColor=080808&color=FF1744"/>
 
-<br/>
+<br/><br/>
 
 <sub>© 2026 Pamela Carvalho · All systems operational.</sub>
 
