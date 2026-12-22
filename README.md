@@ -1,23 +1,24 @@
-# 🔴 PAMELA CARVALHO | DEVELOPER SYSTEM
+## ♫ PAMELA CARVALHO — DEVELOPER JOURNAL
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,40:240609,75:680D19,100:C11235&height=180&section=header&text=PAMELA%20CARVALHO&fontSize=36&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20IN%20PROGRESS&descAlignY=60&descSize=13&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16090B,35:430D19,70:801F30,100:B4434D&height=190&section=header&text=PAMELA%20CARVALHO&fontSize=39&fontColor=E8DDC9&fontAlignY=38&desc=CODE%20%26%20CREATIVITY&descAlignY=59&descSize=15&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=16\&duration=3000\&pause=1000\&color=FF1744\&center=true\&vCenter=true\&width=650\&lines=%3E+INITIALIZING+DEVELOPER+SYSTEM...;%3E+WELCOME+TO+MY+DIGITAL+UNIVERSE.;%3E+BUILDING+THE+FUTURE+WITH+CODE.;%3E+THINK.+CREATE.+INNOVATE." alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=400&size=16&duration=3500&pause=1200&color=D0B58A&center=true&vCenter=true&width=550&lines=Welcome+to+my+little+corner.;A+little+jazz%2C+a+little+code.;Creating+something+beautiful.;Developer+in+progress." />
 
 <br/>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-FF1744?style=for-the-badge\&logo=probot\&logoColor=white"/>
-<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK-240609?style=for-the-badge\&logo=codefactor\&logoColor=FF1744"/>
-<img src="https://img.shields.io/badge/STATUS-LEARNING-240609?style=for-the-badge\&logo=github\&logoColor=FF1744"/>
-
-<br/>\<br/>
-
-<img src="https://komarev.com/ghpvc/?username=pamcarvalhoo&label=PROFILE%20VIEWS&color=C11235&style=flat-square"/>
+<img src="https://img.shields.io/badge/STATUS-LEARNING-430D19?style=flat-square&labelColor=16090B&color=801F30"/> <img src="https://img.shields.io/badge/FOCUS-FULL_STACK-430D19?style=flat-square&labelColor=16090B&color=801F30"/> <img src="https://img.shields.io/badge/MOOD-JAZZ_%26_CODE-430D19?style=flat-square&labelColor=16090B&color=801F30"/>
 
 </div>
 
+<div align="center">
+
+✦ EST. 2026 — THE DEVELOPER JOURNAL ✦
+
+A space where technology meets creativity.
+
+</div>
 
 ## `01` // SOBRE MIM
 
